@@ -270,7 +270,7 @@
         <!-- Top Bar -->
         <header class="navbar-top">
             <div>
-                <h1 class="mb-0">Heally Your Finnily Web Application</h1>
+                <h1 class="mb-0">Employee Management System</h1>
                 <small class="text-secondary">Daily Overview</small>
             </div>
             <div class="nav-actions">
